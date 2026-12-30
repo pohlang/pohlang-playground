@@ -22,6 +22,18 @@ body {
   overflow: hidden;
 }
 
+.pause-banner {
+  padding: 8px 16px;
+  background: #3d2e12;
+  color: #f2d38b;
+  border-bottom: 1px solid #6b5420;
+  font-size: 14px;
+}
+
+.pause-banner a {
+  color: #ffe3a3;
+}
+
 /* Header */
 header { 
   display: flex; 
